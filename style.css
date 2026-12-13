@@ -1,0 +1,278 @@
+body{
+    background: #2A7B9B;
+    background: linear-gradient(90deg, rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    color: #9b9b9b;
+}
+
+.container{
+    max-width: 800px;
+    width: 100%;
+    background: #182d36;
+    background: linear-gradient(90deg, rgba(24, 45, 54, 0.86) 100%, rgba(87, 199, 133, 1) 100%, rgba(99, 98, 49, 1) 76%);
+    border-radius: 10px;
+    padding: 10px 20px;
+    min-height: 400px;
+    height: auto;
+}
+
+.header{
+  display: flex;
+  justify-content: space-between;
+}
+
+.menu{
+  display: flex;
+  gap: 15px;
+}
+
+.menu span{
+  position: relative;
+  transition: all .3s ease;
+  cursor: pointer;
+}
+
+.menu span::after{
+  position: absolute;
+  content: '';
+  width: 3px;
+  height: 5px;
+  top: 20px;
+  left: 0;
+  background-color: #38caef;
+  transition: all .3s ease;
+}
+
+.menu span:hover{
+  color: #38caef;
+}
+
+.menu span:hover::after{
+  width: 100%;
+}
+
+.menu span.active::after{
+  width: 100%;
+  height: 5px;
+  background-color:#38caef ;
+}
+
+.menu span.active{
+  color: #38caef;
+}
+
+/* From Uiverse.io by mrhyddenn */ 
+.form__group {
+  position: relative;
+  padding: 20px 0 0;
+  width: 100%;
+  max-width: 180px;
+  display: flex;
+}
+
+.form__field {
+  font-family: inherit;
+  width: 100%;
+  border: none;
+  border-bottom: 2px solid #9b9b9b;
+  outline: 0;
+  font-size: 17px;
+  color: #fff;
+  padding: 7px 0;
+  background: transparent;
+  transition: border-color 0.2s;
+}
+
+.form__field::placeholder {
+  color: transparent;
+}
+
+.form__field:placeholder-shown ~ .form__label {
+  font-size: 17px;
+  cursor: text;
+  top: 20px;
+}
+
+.form__label {
+  position: absolute;
+  top: 0;
+  display: block;
+  transition: 0.2s;
+  font-size: 17px;
+  color: #9b9b9b;
+  pointer-events: none;
+}
+
+.form__field:focus {
+  padding-bottom: 6px;
+  font-weight: 700;
+  border-width: 3px;
+  border-image: linear-gradient(to right, #116399, #38caef);
+  border-image-slice: 1;
+}
+
+.form__field:focus ~ .form__label {
+  position: absolute;
+  top: 0;
+  display: block;
+  transition: 0.2s;
+  font-size: 17px;
+  color: #38caef;
+  font-weight: 700;
+}
+
+/* reset input */
+.form__field:required, .form__field:invalid {
+  box-shadow: none;
+}
+
+.form__group button{
+    padding: 0 14px;
+    font-weight: bold;
+    font-size: 16px;
+    background-color: transparent;
+    border-width:1px 0px 1px 0px 1px;
+    color: #9b9b9b;
+    cursor: pointer;
+}
+
+.form__group button:hover{
+    color:#38caef ;
+    border-color:#38caef ;
+}
+
+.form__group button:active{
+    color:#38caef ;
+    border-color:#38caef ;
+}
+
+/* notes */
+
+.notes{
+    margin-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.notes > div{
+  position: relative;
+    width: 180px;
+    background-image:url("goguoksana-christmas-9228266_640.png");
+    background-size: contain;
+    height: 180px;
+    padding: 40px;
+    color: gray;
+    overflow-wrap: break-word;
+    cursor:progress;
+    transition: all .3s ease;
+}
+
+.notes > div:hover{
+   opacity: .5;
+   transform: scale(1.1);
+}
+
+.notes > div i:nth-of-type(2){
+  position: absolute;
+  transform: translateX(0);
+  left: 50%;
+  transform: translateY(0);
+  top: 50%;
+  font-size: 20px;
+  cursor: pointer;
+  transition: all .3s ease;
+}
+
+.notes > div .fa-xmark{
+  position: absolute;
+  transform: translateX(0);
+  left: 40%;
+  transform: translateY(0);
+  top: 50%;
+  font-size: 20px;
+  cursor: pointer;
+  transition: all .3s ease;
+}
+
+.notes > div label i:nth-of-type(1){
+  position: absolute;
+  transform: translateX(0);
+  left: 30%;
+  transform: translateY(0);
+  top: 50%;
+  font-size: 20px;
+  cursor: pointer;
+  transition: all .3s ease;
+}
+
+.notes > div i span{
+    opacity: 0;
+  position: absolute;
+  background-color: black;
+  color: white;
+  top: -20px;
+  left: 0;
+  font-size: 14px;
+}
+
+.notes > div i:nth-of-type(1):hover span{
+  opacity: 1;
+}
+
+.notes > div i:nth-of-type(2):hover span{
+  opacity: 1;
+}
+
+.notes > div:hover .fa-xmark{
+  z-index: 99;
+  opacity: 1;
+  color: black;
+  font-size: 40px;
+  transform: translateX(0);
+  left: 50%;
+}
+
+.notes > div:hover i:nth-of-type(2){
+  z-index: 99;
+  opacity: 1;
+  color: black;
+  font-size: 40px;
+  transform: translateX(0);
+  left: 30%;
+}
+
+.notes > div:hover label i:nth-of-type(1){
+  z-index: 99;
+  opacity: 1;
+  color: black;
+  font-size: 40px;
+  transform: translateX(0);
+  left: 10%;
+}
+
+.notes > div p{
+    font-weight: bold;
+    color: #222;
+    font-size: 16px;
+}
+
+.notes > div p .mark{
+  text-decoration: line-through;
+}
+
+input[type='checkbox']{
+  display: none;
+}
+
+label:has(+ input:checked){
+  opacity: .2;
+}
+
+p:has(~ input:checked) {
+    text-decoration: line-through;
+}

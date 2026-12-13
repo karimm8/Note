@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="style.css">
+    <title>App Note</title>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>App Note</h1>
+            <div class="menu">
+                <span id="all" class="item">All</span>
+                <span id="Active" class="item">Active</span>
+                <span id="Completed" class="item">Completed</span>
+            </div>
+        </div>
+        
+        <div class="form__group field">
+            <input type="input" autocomplete="off" class="form__field" placeholder="Name" required="" id="inp">
+            <label for="name" class="form__label">Note</label>
+            <button id="add">+</button>
+        </div>
+        <div class="notes" id="notes">
+
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
